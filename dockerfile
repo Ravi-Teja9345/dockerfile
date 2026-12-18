@@ -1,1 +1,1 @@
-FROM redhat ubi9/ubi
+FROM redhat/ubi9
